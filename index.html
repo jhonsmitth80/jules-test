@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedFast Web Solutions - Professional Websites for Local Businesses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'main-bg': '#F4F4F4',
+                        'dark-bg': '#0C2B4E',
+                        'primary-accent': '#1A3D64',
+                        'secondary-accent': '#1D546C',
+                        'light-text': '#F4F4F4',
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-main-bg text-dark-bg">
+
+    <!-- Header & Navigation -->
+    <header class="bg-dark-bg shadow-md">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-light-text">RedFast Web Solutions</a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#home" class="text-light-text hover:text-secondary-accent">Home</a>
+                <a href="#services" class="text-light-text hover:text-secondary-accent">Services</a>
+                <a href="#about" class="text-light-text hover:text-secondary-accent">About</a>
+                <a href="#contact" class="text-light-text hover:text-secondary-accent">Contact</a>
+                <a href="#contact" class="bg-primary-accent text-light-text px-4 py-2 rounded-md hover:bg-secondary-accent transition duration-300">Get Your Free Quote</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-light-text">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <a href="#home" class="block py-2 px-4 text-sm text-light-text hover:bg-primary-accent">Home</a>
+            <a href="#services" class="block py-2 px-4 text-sm text-light-text hover:bg-primary-accent">Services</a>
+            <a href="#about" class="block py-2 px-4 text-sm text-light-text hover:bg-primary-accent">About</a>
+            <a href="#contact" class="block py-2 px-4 text-sm text-light-text hover:bg-primary-accent">Contact</a>
+            <a href="#contact" class="block py-2 px-4 text-sm bg-primary-accent text-light-text text-center font-bold hover:bg-secondary-accent transition duration-300">Get Your Free Quote</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="bg-primary-accent text-light-text text-center py-20">
+            <div class="container mx-auto px-6">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Your Business Needs a Website. We Make It Fast and Easy.</h1>
+                <p class="text-lg md:text-xl mb-8">Stop losing customers to your competitors. We build professional, affordable websites for local businesses.</p>
+                <a href="#contact" class="bg-dark-bg text-light-text font-bold py-3 px-6 rounded-md hover:bg-secondary-accent transition duration-300">Get Your Free Quote</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center mb-12">Choose Your Perfect Website Package</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Pricing Card 1: Digital Business Card -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 border-t-4 border-secondary-accent">
+                        <h3 class="text-2xl font-bold mb-4">Digital Business Card</h3>
+                        <p class="text-4xl font-bold mb-4">2000dhs</p>
+                        <p class="text-gray-600 mb-6">The perfect starter site to look professional and get online.</p>
+                        <ul class="space-y-4 text-gray-700 mb-8">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-secondary-accent mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                3-5 Pages
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-secondary-accent mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                Mobile-Friendly Design
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-secondary-accent mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                Contact Form
+                            </li>
+                        </ul>
+                        <a href="#contact" class="w-full text-center bg-secondary-accent text-light-text font-bold py-3 px-6 rounded-md hover:bg-primary-accent transition duration-300 block">Get Started</a>
+                    </div>
+
+                    <!-- Pricing Card 2: Growth Engine -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 border-t-4 border-primary-accent transform md:scale-110 relative">
+                        <span class="absolute top-0 right-0 bg-primary-accent text-light-text text-xs font-bold px-3 py-1 rounded-bl-lg">Most Popular</span>
+                        <h3 class="text-2xl font-bold mb-4">Growth Engine</h3>
+                        <p class="text-4xl font-bold mb-4">3000dhs</p>
+                        <p class="text-gray-600 mb-6">Our all-in-one solution to get found by new customers.</p>
+                        <ul class="space-y-4 text-gray-700 mb-8">
+                           <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary-accent mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                Everything in Tier 1
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary-accent mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                Google Business Profile Setup
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary-accent mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                Basic Local SEO
+                            </li>
+                             <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-primary-accent mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                Booking / Quote Form
+                            </li>
+                        </ul>
+                        <a href="#contact" class="w-full text-center bg-primary-accent text-light-text font-bold py-3 px-6 rounded-md hover:bg-secondary-accent transition duration-300 block">Get Started</a>
+                    </div>
+
+                    <!-- Pricing Card 3: Custom Solution -->
+                    <div class="bg-white rounded-lg shadow-lg p-8 border-t-4 border-secondary-accent">
+                        <h3 class="text-2xl font-bold mb-4">Custom Solution</h3>
+                        <p class="text-4xl font-bold mb-4">Starts at 7000dhs</p>
+                        <p class="text-gray-600 mb-6">For complex needs like e-commerce, custom apps, and databases.</p>
+                        <ul class="space-y-4 text-gray-700 mb-8">
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-secondary-accent mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                Full .NET/React Development
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-secondary-accent mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                E-commerce & Databases
+                            </li>
+                            <li class="flex items-center">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-secondary-accent mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                                API Integration
+                            </li>
+                        </ul>
+                        <a href="#contact" class="w-full text-center bg-secondary-accent text-light-text font-bold py-3 px-6 rounded-md hover:bg-primary-accent transition duration-300 block">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="bg-white py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold mb-12">Our Simple 3-Step Process</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="flex flex-col items-center">
+                        <div class="bg-primary-accent text-light-text rounded-full h-24 w-24 flex items-center justify-center text-3xl font-bold mb-4">1</div>
+                        <h3 class="text-2xl font-bold mb-2">Discovery</h3>
+                        <p class="text-gray-600">We start by learning about your business, your goals, and your customers to ensure we build a website that delivers results.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="bg-primary-accent text-light-text rounded-full h-24 w-24 flex items-center justify-center text-3xl font-bold mb-4">2</div>
+                        <h3 class="text-2xl font-bold mb-2">Build</h3>
+                        <p class="text-gray-600">We design and develop a professional, mobile-friendly website that's tailored to your brand and optimized for success.</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="bg-primary-accent text-light-text rounded-full h-24 w-24 flex items-center justify-center text-3xl font-bold mb-4">3</div>
+                        <h3 class="text-2xl font-bold mb-2">Launch</h3>
+                        <p class="text-gray-600">We launch your new website, making it live for the world to see. You're now ready to attract more customers online!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold mb-4">We're RedFast, Your Local Web Partner.</h2>
+                <p class="max-w-3xl mx-auto text-lg text-gray-700">
+                    We're not a big, faceless agency. We're developers who want to help other local businesses succeed. We're fast, affordable, and we focus on what matters: getting you results.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white py-20">
+            <div class="container mx-auto px-6">
+                <div class="max-w-2xl mx-auto text-center">
+                    <h2 class="text-3xl font-bold mb-4">Ready to Grow Your Business?</h2>
+                    <p class="text-gray-600 mb-8">Fill out the form below for a free, no-obligation quote.</p>
+                </div>
+                <form class="max-w-2xl mx-auto">
+                    <div class="flex flex-wrap -mx-3 mb-6">
+                        <div class="w-full md:w-1/2 px-3 mb-6 md:mb-0">
+                            <label class="block uppercase tracking-wide text-gray-700 text-xs font-bold mb-2" for="grid-first-name">
+                                Name
+                            </label>
+                            <input class="appearance-none block w-full bg-gray-200 text-gray-700 border rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white" id="grid-first-name" type="text" placeholder="Jane Doe">
+                        </div>
+                        <div class="w-full md:w-1/2 px-3">
+                            <label class="block uppercase tracking-wide text-gray-700 text-xs font-bold mb-2" for="grid-last-name">
+                                Email
+                            </label>
+                            <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-white focus:border-gray-500" id="grid-last-name" type="email" placeholder="jane@example.com">
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap -mx-3 mb-6">
+                        <div class="w-full px-3">
+                            <label class="block uppercase tracking-wide text-gray-700 text-xs font-bold mb-2" for="grid-password">
+                                Phone (Optional)
+                            </label>
+                            <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500" id="grid-password" type="tel" placeholder="(123) 456-7890">
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap -mx-3 mb-6">
+                        <div class="w-full px-3">
+                            <label class="block uppercase tracking-wide text-gray-700 text-xs font-bold mb-2" for="grid-state">
+                                What service are you interested in?
+                            </label>
+                            <div class="relative">
+                                <select class="block appearance-none w-full bg-gray-200 border border-gray-200 text-gray-700 py-3 px-4 pr-8 rounded leading-tight focus:outline-none focus:bg-white focus:border-gray-500" id="grid-state">
+                                    <option>Digital Business Card</option>
+                                    <option>Growth Engine</option>
+                                    <option>Custom Solution</option>
+                                </select>
+                                <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-700">
+                                    <svg class="fill-current h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"/></svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap -mx-3 mb-6">
+                        <div class="w-full px-3">
+                            <label class="block uppercase tracking-wide text-gray-700 text-xs font-bold mb-2" for="grid-password">
+                                Message
+                            </label>
+                            <textarea class=" no-resize appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500 h-48 resize-none" id="message"></textarea>
+                        </div>
+                    </div>
+                    <div class="md:flex md:items-center">
+                        <div class="md:w-1/3">
+                            <button class="shadow bg-primary-accent hover:bg-secondary-accent focus:shadow-outline focus:outline-none text-white font-bold py-2 px-4 rounded" type="button">
+                                Send Message
+                            </button>
+                        </div>
+                        <div class="md:w-2/3"></div>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark-bg text-light-text py-6">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2025 RedFast Web Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
